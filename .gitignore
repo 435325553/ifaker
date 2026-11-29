@@ -1,0 +1,16 @@
+# 编译中间产物
+*.class
+classes/
+dex/
+tmp.apk
+aligned.apk
+u.apk
+*.idsig
+
+# 签名文件
+*.jks
+*.keystore
+
+# 系统文件
+.DS_Store
+Thumbs.db
